@@ -2,12 +2,6 @@
 
 Identity, permissions, and signed audit receipts for AI agent tool calls.
 
-`Python` `FastAPI` `SQLite` `MCP` `Ed25519`
-
-> One of four projects on running AI agents safely: **AgentHub** · [AgentGuard](https://github.com/asquitt/agent-guard) · [AgentTrace](https://github.com/asquitt/agent-trace) · [SynthArena](https://github.com/asquitt/synth-arena)
-
-## Overview
-
 Getting an AI agent to call a tool is easy. The hard part is everything around the call: who is the agent, what is it allowed to do, was that permission revoked a second ago, and what happens if the call times out halfway through?
 
 AgentHub is a FastAPI service that answers those questions. It gives each agent an identity, lets agents hand off limited authority to each other, checks policy before every call, and forwards approved calls to an MCP tool. Every call ends with a signed receipt.
